@@ -1,0 +1,8 @@
+C:\Users\UPN\Desktop\sesion12_\aguilarjiménezdiegonicolas\caso01_global\bin\Debug\caso01_global.exe.config
+C:\Users\UPN\Desktop\sesion12_\aguilarjiménezdiegonicolas\caso01_global\bin\Debug\caso01_global.exe
+C:\Users\UPN\Desktop\sesion12_\aguilarjiménezdiegonicolas\caso01_global\bin\Debug\caso01_global.pdb
+C:\Users\UPN\Desktop\sesion12_\aguilarjiménezdiegonicolas\caso01_global\obj\Debug\caso01_global.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\sesion12_\aguilarjiménezdiegonicolas\caso01_global\obj\Debug\caso01_global.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\sesion12_\aguilarjiménezdiegonicolas\caso01_global\obj\Debug\caso01_global.exe
+C:\Users\UPN\Desktop\sesion12_\aguilarjiménezdiegonicolas\caso01_global\obj\Debug\caso01_global.pdb
+C:\Users\UPN\Desktop\sesion12_\aguilarjiménezdiegonicolas\caso01_global\obj\Debug\caso01_global.exe.config
