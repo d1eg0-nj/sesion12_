@@ -1,13 +1,21 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\UPN\\Desktop\\sesion12_\\aguilarjim\u00E9nezdiegonicolas\\",
+  "WorkspaceRootPath": "C:\\Users\\UPN\\Desktop\\sesion12_VVV\\aguilarjim\u00E9nezdiegonicolas\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{AEF33194-026B-4493-A305-C2CD9D4C0B4C}|caso01_global\\caso01_global.csproj|c:\\users\\upn\\desktop\\sesion12_\\aguilarjim\u00E9nezdiegonicolas\\caso01_global\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1B59909F-75CF-4833-BB6E-79D298DF9A4E}|ejer1\\ejer1.csproj|c:\\users\\upn\\desktop\\sesion12_vvv\\aguilarjim\u00E9nezdiegonicolas\\ejer1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B59909F-75CF-4833-BB6E-79D298DF9A4E}|ejer1\\ejer1.csproj|solutionrelative:ejer1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B59909F-75CF-4833-BB6E-79D298DF9A4E}|ejer1\\ejer1.csproj|C:\\Users\\UPN\\Desktop\\sesion12_VVV\\aguilarjim\u00E9nezdiegonicolas\\ejer1\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B59909F-75CF-4833-BB6E-79D298DF9A4E}|ejer1\\ejer1.csproj|solutionrelative:ejer1\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AEF33194-026B-4493-A305-C2CD9D4C0B4C}|caso01_global\\caso01_global.csproj|C:\\Users\\UPN\\Desktop\\sesion12_VVV\\aguilarjim\u00E9nezdiegonicolas\\caso01_global\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AEF33194-026B-4493-A305-C2CD9D4C0B4C}|caso01_global\\caso01_global.csproj|solutionrelative:caso01_global\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{45445DD5-7681-437E-B77B-CC375103A7F7}|caso01\\caso01.csproj|C:\\Users\\UPN\\Desktop\\sesion12_\\aguilarjim\u00E9nezdiegonicolas\\caso01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{45445DD5-7681-437E-B77B-CC375103A7F7}|caso01\\caso01.csproj|C:\\Users\\UPN\\Desktop\\sesion12_VVV\\aguilarjim\u00E9nezdiegonicolas\\caso01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{45445DD5-7681-437E-B77B-CC375103A7F7}|caso01\\caso01.csproj|solutionrelative:caso01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -18,28 +26,52 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Estudiante.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\sesion12_VVV\\aguilarjim\u00E9nezdiegonicolas\\ejer1\\Estudiante.cs",
+              "RelativeDocumentMoniker": "ejer1\\Estudiante.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\sesion12_VVV\\aguilarjim\u00E9nezdiegonicolas\\ejer1\\Estudiante.cs",
+              "RelativeToolTip": "ejer1\\Estudiante.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAwEwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T14:23:44.859Z"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\sesion12_\\aguilarjim\u00E9nezdiegonicolas\\caso01_global\\Program.cs",
-              "RelativeDocumentMoniker": "caso01_global\\Program.cs",
-              "ToolTip": "C:\\Users\\UPN\\Desktop\\sesion12_\\aguilarjim\u00E9nezdiegonicolas\\caso01_global\\Program.cs",
-              "RelativeToolTip": "caso01_global\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMMAAAAAAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\sesion12_VVV\\aguilarjim\u00E9nezdiegonicolas\\ejer1\\Program.cs",
+              "RelativeDocumentMoniker": "ejer1\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\sesion12_VVV\\aguilarjim\u00E9nezdiegonicolas\\ejer1\\Program.cs",
+              "RelativeToolTip": "ejer1\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwDUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-06T13:20:26.386Z",
+              "WhenOpened": "2025-11-07T14:22:06.554Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\sesion12_\\aguilarjim\u00E9nezdiegonicolas\\caso01\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\sesion12_VVV\\aguilarjim\u00E9nezdiegonicolas\\caso01_global\\Program.cs",
+              "RelativeDocumentMoniker": "caso01_global\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\sesion12_VVV\\aguilarjim\u00E9nezdiegonicolas\\caso01_global\\Program.cs",
+              "RelativeToolTip": "caso01_global\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T13:20:26.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\sesion12_VVV\\aguilarjim\u00E9nezdiegonicolas\\caso01\\Program.cs",
               "RelativeDocumentMoniker": "caso01\\Program.cs",
-              "ToolTip": "C:\\Users\\UPN\\Desktop\\sesion12_\\aguilarjim\u00E9nezdiegonicolas\\caso01\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\sesion12_VVV\\aguilarjim\u00E9nezdiegonicolas\\caso01\\Program.cs",
               "RelativeToolTip": "caso01\\Program.cs",
               "ViewState": "AgIAABgAAAAAAAAAAAAqwC0AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
